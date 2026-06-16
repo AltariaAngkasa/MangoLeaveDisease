@@ -1,0 +1,5 @@
+Algal_Leaf_Spot
+Anthracnose
+Gall_Midge
+Healthy
+Sooty_Mold
